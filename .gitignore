@@ -1,0 +1,9 @@
+__pycache__/
+dataset/
+dataset_cleaned/
+datasets/
+datasets.rar
+*.wav
+*.mp3
+*.pkl
+venv/

@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+librosa
+scikit-learn
+numpy
+joblib
+pydub
+imageio-ffmpeg
+matplotlib
+# torch
+# torchaudio
+# torchvision
